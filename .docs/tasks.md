@@ -122,8 +122,8 @@
 
 ### Task 5.1: Implementar `getWeatherForCity(cityName: string)` em `src/services/weather.ts`
 
-- [ ] **Descrição**: Orquestrar fluxo completo: validação → geocodificação → validação → forecast → transformação
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Orquestrar fluxo completo: validação → geocodificação → validação → forecast → transformação
+- [x] **Critério de aprovação**:
   - Implementa fluxo exato da [Seção 4.6 - Fluxo de Dados](./prd.md#46-fluxo-de-dados)
   - Chama `validateGeocodingParams` → `searchCity` → `validateWeatherParams` → `fetchWeather`
   - Retorna `WeatherDisplayData | null` com dados transformados (merge current + current_units + weather description)
@@ -131,7 +131,7 @@
   - Converte `is_day` (0/1) para boolean `isDay`
   - Formata data atual em pt-BR (usar `Intl.DateTimeFormat('pt-BR').format(new Date())`)
   - Retorna `null` em qualquer etapa de falha (propaga erro para UI)
-- [ ] **Referência PRD**: [Seção 4.6](./prd.md#46-fluxo-de-dados), [RF-04.3](./prd.md#24-exibição-de-dados-rf-04), [RF-04.4](./prd.md#24-exibição-de-dados-rf-04)
+- [x] **Referência PRD**: [Seção 4.6](./prd.md#46-fluxo-de-dados), [RF-04.3](./prd.md#24-exibição-de-dados-rf-04), [RF-04.4](./prd.md#24-exibição-de-dados-rf-04)
 
 ---
 

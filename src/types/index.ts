@@ -47,6 +47,7 @@ export interface CurrentWeather {
   wind_speed_10m: number;
   wind_direction_10m: number;
   weather_code: number;
+  current_units?: CurrentUnits;
 }
 
 export interface ForecastResponse {

@@ -172,6 +172,7 @@ export async function fetchWeather(
       wind_speed_10m: current.wind_speed_10m,
       wind_direction_10m: current.wind_direction_10m,
       weather_code: current.weather_code,
+      current_units: units,
     }
   } catch {
     return null
