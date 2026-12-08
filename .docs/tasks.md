@@ -75,26 +75,26 @@
 
 ### Task 4.1: Implementar `validateGeocodingParams` em `src/api/openmeteo.ts`
 
-- [ ] **Descrição**: Validar parâmetros de entrada para busca de cidade
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Validar parâmetros de entrada para busca de cidade
+- [x] **Critério de aprovação**:
   - Retorna `true` para cityName não vazio e string válida
   - Retorna `false` para string vazia, undefined, null, ou apenas whitespace
   - Conforme [Seção 4.4 - Regras de validação](./prd.md#44-funções-da-camada-api-srcapiopenmeteots)
-- [ ] **Referência PRD**: [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-02.3](./prd.md#22-geocodificação-rf-02)
+- [x] **Referência PRD**: [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-02.3](./prd.md#22-geocodificação-rf-02)
 
 ### Task 4.2: Implementar `validateWeatherParams` em `src/api/openmeteo.ts`
 
-- [ ] **Descrição**: Validar latitude, longitude e timezone antes de chamar Forecast API
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Validar latitude, longitude e timezone antes de chamar Forecast API
+- [x] **Critério de aprovação**:
   - Retorna `true` se: latitude entre -90 e 90, longitude entre -180 e 180, timezone string não vazia
   - Retorna `false` caso contrário
   - Conforme [Seção 4.4 - Regras de validação](./prd.md#44-funções-da-camada-api-srcapiopenmeteots)
-- [ ] **Referência PRD**: [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-02.3](./prd.md#22-geocodificação-rf-02)
+- [x] **Referência PRD**: [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-02.3](./prd.md#22-geocodificação-rf-02)
 
 ### Task 4.3: Implementar `searchCity(cityName: string)` em `src/api/openmeteo.ts`
 
-- [ ] **Descrição**: Chamar Geocoding API do OpenMeteo com parâmetros obrigatórios
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Chamar Geocoding API do OpenMeteo com parâmetros obrigatórios
+- [x] **Critério de aprovação**:
   - Endpoint: `https://geocoding-api.open-meteo.com/v1/search`
   - Parâmetros: `name`, `language=pt`, `countryCode=BR`, `count=1` (conforme [RF-01.4](./prd.md#21-busca-de-cidade-rf-01))
   - Timeout de 10s (conforme [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots))
@@ -102,19 +102,19 @@
   - Retorna `null` se array `results` vazio/ausente (conforme [RF-02.2](./prd.md#22-geocodificação-rf-02))
   - Trata erros de rede/http retornando `null`
   - Extrai: `name`, `latitude`, `longitude`, `country_code`, `timezone` (conforme [RF-02.1](./prd.md#22-geocodificação-rf-02))
-- [ ] **Referência PRD**: [Seção 4.2.1](./prd.md#421-geocoding-api), [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-01.4](./prd.md#21-busca-de-cidade-rf-01), [RF-02.1](./prd.md#22-geocodificação-rf-02), [RF-02.2](./prd.md#22-geocodificação-rf-02)
+- [x] **Referência PRD**: [Seção 4.2.1](./prd.md#421-geocoding-api), [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-01.4](./prd.md#21-busca-de-cidade-rf-01), [RF-02.1](./prd.md#22-geocodificação-rf-02), [RF-02.2](./prd.md#22-geocodificação-rf-02)
 
 ### Task 4.4: Implementar `fetchWeather(latitude, longitude, timezone)` em `src/api/openmeteo.ts`
 
-- [ ] **Descrição**: Chamar Forecast API do OpenMeteo com parâmetros obrigatórios
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Chamar Forecast API do OpenMeteo com parâmetros obrigatórios
+- [x] **Critério de aprovação**:
   - Endpoint: `https://api.open-meteo.com/v1/forecast`
   - Parâmetros obrigatórios: `latitude`, `longitude`, `timezone`, `hourly=temperature_2m`, `current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation_probability,precipitation,wind_speed_10m,wind_direction_10m,weather_code` (conforme [RF-03.2](./prd.md#23-consulta-de-clima-rf-03))
   - Timeout de 10s
   - Retorna `CurrentWeather | null` (objeto `current` da resposta)
   - Retorna `null` se API falhar ou dados incompletos (conforme [RF-03.4](./prd.md#23-consulta-de-clima-rf-03))
   - Extrai `current` (valores) e `current_units` (unidades) (conforme [RF-03.3](./prd.md#23-consulta-de-clima-rf-03))
-- [ ] **Referência PRD**: [Seção 4.2.2](./prd.md#422-forecast-api), [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-03.1](./prd.md#23-consulta-de-clima-rf-03), [RF-03.2](./prd.md#23-consulta-de-clima-rf-03), [RF-03.3](./prd.md#23-consulta-de-clima-rf-03), [RF-03.4](./prd.md#23-consulta-de-clima-rf-03)
+- [x] **Referência PRD**: [Seção 4.2.2](./prd.md#422-forecast-api), [Seção 4.4](./prd.md#44-funções-da-camada-api-srcapiopenmeteots), [RF-03.1](./prd.md#23-consulta-de-clima-rf-03), [RF-03.2](./prd.md#23-consulta-de-clima-rf-03), [RF-03.3](./prd.md#23-consulta-de-clima-rf-03), [RF-03.4](./prd.md#23-consulta-de-clima-rf-03)
 
 ---
 
