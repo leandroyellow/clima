@@ -61,13 +61,13 @@
 
 ### Task 3.1: Implementar mapeamento Weather Code (WMO) em `src/utils/weather-codes.ts`
 
-- [ ] **Descrição**: Criar objeto `WEATHER_CODES` e função `getWeatherDescription(code: number): string`
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Criar objeto `WEATHER_CODES` e função `getWeatherDescription(code: number): string`
+- [x] **Critério de aprovação**:
   - Mapeamento completo conforme [Seção 4.5 - Mapeamento Weather Code (WMO)](./prd.md#45-mapeamento-weather-code-wmo)
   - Função retorna descrição em português para códigos válidos
   - Função retorna "Desconhecido" ou similar para códigos não mapeados
   - Testes manuais: `getWeatherDescription(0)` → "Céu limpo", `getWeatherDescription(95)` → "Tempestade"
-- [ ] **Referência PRD**: [Seção 4.5](./prd.md#45-mapeamento-weather-code-wmo), [RF-04.3](./prd.md#24-exibição-de-dados-rf-04)
+- [x] **Referência PRD**: [Seção 4.5](./prd.md#45-mapeamento-weather-code-wmo), [RF-04.3](./prd.md#24-exibição-de-dados-rf-04)
 
 ---
 
