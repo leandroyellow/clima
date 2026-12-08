@@ -48,12 +48,12 @@
 
 ### Task 2.1: Criar interfaces TypeScript em `src/types/index.ts`
 
-- [ ] **Descrição**: Implementar todas as interfaces definidas na [Seção 4.3 - Interfaces TypeScript](./prd.md#43-interfaces-typescript)
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Implementar todas as interfaces definidas na [Seção 4.3 - Interfaces TypeScript](./prd.md#43-interfaces-typescript)
+- [x] **Critério de aprovação**:
   - Interfaces: `GeocodingResult`, `GeocodingResponse`, `CurrentUnits`, `CurrentWeather`, `ForecastResponse`, `WeatherDisplayData`
   - Tipagem estrita (sem `any`)
   - Exportadas corretamente para uso nas outras camadas
-- [ ] **Referência PRD**: [Seção 4.3](./prd.md#43-interfaces-typescript)
+- [x] **Referência PRD**: [Seção 4.3](./prd.md#43-interfaces-typescript)
 
 ---
 
