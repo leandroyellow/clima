@@ -17,8 +17,8 @@
 
 ### Task 1.1: Inicializar projeto Vite + TypeScript
 
-- [ ] **Descrição**: Criar projeto Vite com template vanilla-ts
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Criar projeto Vite com template vanilla-ts
+- [x] **Critério de aprovação**:
   - `npm create vite@latest clima -- --template vanilla-ts` executado com sucesso
   - `npm install` roda sem erros
   - `npm run dev` inicia servidor de desenvolvimento
@@ -27,16 +27,16 @@
 
 ### Task 1.2: Configurar estrutura de pastas conforme arquitetura
 
-- [ ] **Descrição**: Criar diretórios `src/api`, `src/services`, `src/ui`, `src/types`, `src/utils`
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Criar diretórios `src/api`, `src/services`, `src/ui`, `src/types`, `src/utils`
+- [x] **Critério de aprovação**:
   - Estrutura de pastas corresponde exatamente à [Seção 4.1 - Arquitetura de Camadas](./prd.md#41-arquitetura-de-camadas)
   - Arquivos `.gitkeep` criados se necessário
 - [ ] **Referência PRD**: [Seção 4.1](./prd.md#41-arquitetura-de-camadas)
 
 ### Task 1.3: Configurar ESLint + Prettier (opcional mas recomendado)
 
-- [ ] **Descrição**: Adicionar linting e formatação de código
-- [ ] **Critério de aprovação**:
+- [x] **Descrição**: Adicionar linting e formatação de código
+- [x] **Critério de aprovação**:
   - `npm run lint` executa sem erros
   - `npm run format` formata código consistentemente
   - Configuração compatível com TypeScript strict mode
